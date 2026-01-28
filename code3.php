@@ -2,9 +2,20 @@
 
 $fruits = ["apple", "banana", "cherry", "avocado"];
 
-for($i = 0; $i < count($fruits); $i++){
 
-    echo $fruits[$i];
+foreach($fruits as $fruit){
+    echo $fruit;
 }
 
 ?>
+
+
+
+
+
+
+<!--
+for($i = 0; $i < count($fruits); $i++){
+     echo $fruits[$i];
+}
+-->

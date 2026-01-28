@@ -25,6 +25,8 @@ foreach ($students as $student) {
     foreach ($student["Atzīmes"] as $atzime) {
         echo $atzime . "";
     }
+     
+
 
     echo "\n\n";
 }
