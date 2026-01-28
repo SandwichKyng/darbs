@@ -14,10 +14,17 @@ $personas = [
     ]
 ];
 
-    echo $personas[0]["vards"];
+
 
    foreach($personas as $person){
          echo $person["vards"] . " ";
+
+         foreach($person["valodas"] as $valoda){
+               echo $valoda .  " " ;
+         }
    }
 
-?>
+
+
+
+    // echo $personas[0]["vards"];
