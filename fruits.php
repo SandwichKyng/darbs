@@ -18,9 +18,17 @@ $students = [
     ]
 ];
 
-foreach ($students as $value) {
-    echo $value["Vārds"] . "\n";
+foreach ($students as $student) {
+    echo $student["Vārds"] . "\n";
+    echo $student["Vecums"] . "\n";
+
+    foreach ($student["Atzīmes"] as $atzime) {
+        echo $atzime . "";
+    }
+
+    echo "\n\n";
 }
+
 
 
 
