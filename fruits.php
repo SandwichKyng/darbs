@@ -32,10 +32,7 @@ foreach ($students as $student) {
 
 
 
-
-
-
-// $fruits = array("Ābols", "Banāns", "Ķirsies", "Dateles");
+//    $fruits = array("Ābols", "Banāns", "Ķirsies", "Dateles");
 //    echo $fruits[1]
 
 //    $ages = array("Alise" => 30, "Bobs" => 25, "Čārlijs" => 35);
